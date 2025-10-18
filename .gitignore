@@ -1,0 +1,16 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+pnpm-lock.yaml
+yarn.lock
+
+# Editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local data (if you export Dexie snapshots later)
+*.local.json
+*.local.sqlite
